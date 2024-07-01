@@ -1,12 +1,13 @@
 # Barra de Pesquisa
 
-![image](https://github.com/GustavoArielRos/aluno-mvc-com-sqlserver/assets/101509337/4fab6469-13d8-4b8c-b05a-d590b99c08f0)
+![image](https://github.com/GustavoArielRos/aluno-mvc-sql/assets/101509337/2bbe8c7a-630a-4c74-b263-577f3b3885cd)
 
-![image](https://github.com/GustavoArielRos/aluno-mvc-com-sqlserver/assets/101509337/a2cf166e-659c-407b-8cb1-ce23f5eb11d3)
+![image](https://github.com/GustavoArielRos/aluno-mvc-sql/assets/101509337/b35b4934-e8f6-4ceb-bf15-afcd3f48599a)
+
 
 # Usar o for com select
 
-![image](https://github.com/GustavoArielRos/aluno-mvc-com-sqlserver/assets/101509337/ad90fbc7-3491-4581-a747-0ac3a5231f18)
+![image](https://github.com/GustavoArielRos/aluno-mvc-sql/assets/101509337/be74ffb9-2a86-491e-9a8c-302b350f2489)
 
 
 # Outros anotações
